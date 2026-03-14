@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- WhatsApp Primary Greens -->
+    <color name="whatsapp_green">#075E54</color>
+    <color name="whatsapp_green_dark">#054C44</color>
+    <color name="whatsapp_green_light">#128C7E</color>
+
+    <!-- Accent -->
+    <color name="whatsapp_accent">#25D366</color>
+
+    <!-- Chat Colors -->
+    <color name="message_sent">#DCF8C6</color>
+    <color name="message_received">#FFFFFF</color>
+
+    <!-- Backgrounds -->
+    <color name="chat_background">#ECE5DD</color>
+
+    <!-- Common -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="whatsapp_green1">#075E54</color>
+
+</resources>

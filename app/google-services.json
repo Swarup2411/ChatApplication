@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "481168860357",
+    "firebase_url": "https://whatsappclone-15ae2-default-rtdb.firebaseio.com",
+    "project_id": "whatsappclone-15ae2",
+    "storage_bucket": "whatsappclone-15ae2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481168860357:android:54c65851ce58c72731bcac",
+        "android_client_info": {
+          "package_name": "com.mountrich.whatsapp_clone"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "481168860357-532r6k2llvs9gejl9oacqrsbv5t9vr3l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mountrich.whatsapp_clone",
+            "certificate_hash": "9812803f3b7a483c70dc5a525ca3199429ba3e6f"
+          }
+        },
+        {
+          "client_id": "481168860357-9mhtihaqvh81s87o0os2880dp5jsfp8q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChhJbcLloSnvN3XtK1kjyf4o4NVXdYfqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "481168860357-9mhtihaqvh81s87o0os2880dp5jsfp8q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
